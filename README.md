@@ -1,4 +1,4 @@
-# 🎭 Tribus Urbanas: Cosplay
+🎭 Tribus Urbanas: Cosplay
 
 ¡Bienvenido/a a mi proyecto! Este sitio web es una plataforma interactiva y visual dedicada a explorar la cultura, la historia y el impacto de la tribu urbana del **Cosplay**. 
 
@@ -6,7 +6,7 @@ El objetivo principal de este proyecto fue crear una experiencia digital atracti
 
 ---
 
-## 🚀 Características del Proyecto
+🚀 Características del Proyecto
 
 * **Diseño 100% Responsivo:** La interfaz se adapta perfectamente a cualquier dispositivo, desde pantallas de escritorio hasta tablets y teléfonos móviles (Mobile-First approach).
 * **Navegación Intuitiva:** Menú de navegación dinámico y estructurado para facilitar la lectura del contenido.
@@ -16,7 +16,7 @@ El objetivo principal de este proyecto fue crear una experiencia digital atracti
 
 ---
 
-## 🛠️ Tecnologías Utilizadas
+🛠️ Tecnologías Utilizadas
 
 * **HTML5:** Estructuración semántica del contenido.
 * **CSS3:** Estilos personalizados, Flexbox/Grid para el diseño adaptativo, animaciones y transiciones.
@@ -24,7 +24,7 @@ El objetivo principal de este proyecto fue crear una experiencia digital atracti
 
 ---
 
-## 🔗 Demo En Vivo
+🔗 Demo En Vivo
 
-Podés ver el sitio web funcionando en tiempo real haciendo clic en el siguiente enlace:
-👉 
+Se puede visualizar el sitio web funcionando en el siguiente enlace:
+👉 https://aylenluna.github.io/Proyecto-Cosplay/
