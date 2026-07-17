@@ -1,0 +1,123 @@
+
+:root {
+    --white: #FCF8F8;
+    --bg-card: #FBEFEF;
+    --border-color: #F9DFDF;
+    --accent-color: #F5AFAF;
+    --text-color: #4A3E3E;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--white);
+    color: var(--text-color);
+}
+
+
+.experiencia-background {
+    background: linear-gradient(135deg, rgba(74, 62, 62, 0.4), rgba(245, 175, 175, 0.3)), 
+                url('IMAGES/fondo_exp.jpg') no-repeat center center/cover;
+    background-attachment: fixed;
+    padding: 40px 20px;
+    width: 100%;    
+    display: block;
+    height: auto;
+    min-height: 100vh;
+}
+
+.subtitulo-seccion {
+    text-align: center;
+    color: var(--white);
+    font-size: 2.2rem;
+    font-weight: 600;
+    margin-top: 0px; /* Sin aire molesto arriba */
+    margin-bottom: 35px;
+    text-shadow: 2px 2px 8px rgba(74, 62, 62, 0.5);
+}
+
+.bitacora-card {
+    background-color: rgba(251, 239, 239, 0.85); 
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px); 
+    
+    border-left: 6px solid var(--accent-color); 
+    border-top: 1px solid rgba(249, 223, 223, 0.6);
+    border-right: 1px solid rgba(249, 223, 223, 0.6);
+    border-bottom: 1px solid rgba(249, 223, 223, 0.6);
+    
+    border-radius: 16px; 
+    padding: 35px;
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto 35px auto;
+    box-shadow: 0 10px 30px rgba(74, 62, 62, 0.15); 
+}
+
+.bitacora-card h2 {
+    color: var(--text-color);
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.bitacora-card p {
+    color: var(--text-color);
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.bitacora-card p:last-child {
+    margin-bottom: 0; 
+}
+
+.tarjeta-general {
+    max-width: 3000px !important; 
+    border-left: 6px solid #b5ebd5 !important; 
+    margin-top: 40px !important;    
+    background-color: rgba(240, 252, 247, 0.9) !important; 
+}
+
+.footer {
+    margin-top: 0 !important; 
+    background-color: var(--white);
+    color: var(--text-color);
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    font-size: 0.9rem;
+    border-top: 1px solid var(--border-color); 
+    position: relative;
+    z-index: 10;
+}
+
+@media (max-width: 768px) {
+    .subtitulo-seccion {
+        font-size: 1.6rem;
+        margin-top: 15px;
+        margin-bottom: 20px;
+    }
+
+    .bitacora-card {
+        padding: 20px; 
+        margin-bottom: 20px;
+    }
+
+    .bitacora-card h2 {
+        font-size: 1.3rem;
+    }
+
+    .bitacora-card p {
+        font-size: 0.95rem;
+    }
+    
+    .experiencia-background {
+        background-attachment: scroll; 
+    }
+}

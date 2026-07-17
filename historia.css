@@ -1,0 +1,53 @@
+:root {
+    --white: #FCF8F8;
+    --bg-card: #FBEFEF;
+    --border-color: #F9DFDF;
+    --accent-color: #F5AFAF;
+    --text-color: #4A3E3E;
+}
+
+
+.foto-historia {
+    width: 280px;
+    background-color: #FFFFFF;
+    border: 1px solid #F9DFDF; 
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(74, 62, 62, 0.06);
+    margin-bottom: 15px;
+}
+
+.foto-historia img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+.foto-izq {
+    float: left;
+    margin-right: 25px;
+}
+
+.foto-der {
+    float: right;
+    margin-left: 25px;
+}
+
+figcaption {
+    font-size: 0.8rem;
+    color: #7A6A6A;
+    font-style: italic;
+    text-align: center;
+    margin-top: 8px;
+    line-height: 1.4;
+}
+
+@media (max-width: 650px) {
+    .foto-historia {
+        float: none !important;
+        width: 100%;
+        margin: 20px 0 !important;
+        padding: 8px;
+    }
+}

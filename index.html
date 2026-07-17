@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosplay en el AMBA - Inicio</title>
+    <link rel="icon" type="image/png" href="IMAGES/ICON.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Encabezado y Menú de Navegación -->
+<header class="header">
+    <div class="nav-container">
+        <a href="index.html" class="logo">🌸 Cosplay<span>AMBA</span></a>        
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+        <label for="menu-toggle" class="hamburger-label">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link active">Inicio</a>
+            <a href="historia.html" class="nav-link">Historia</a>
+            <a href="amba.html" class="nav-link">El AMBA</a>
+            <a href="entrevistas.html" class="nav-link">Entrevistas</a>
+            <a href="experiencia.html" class="nav-link">Experiencia</a>
+        </nav>
+    </div>
+</header>
+
+    <!-- Portada -->
+    <section class="hero-banner">
+        <div class="hero-content">
+            <h1>Arte, Identidad y Performance</h1>
+            <p>Descubriendo el impacto cultural del cosplay en el Área Metropolitana de Buenos Aires.</p>
+            <a href="amba.html" class="btn-primary">Explorar la Tribu</a>
+        </div>
+    </section>
+
+    <!-- Contenido Principal: Presentación de la Tribu -->
+    <main class="main-content">
+        <div class="intro-container">
+            <div class="intro-text">
+                <h2>¿Qué es el Cosplay?</h2>
+                <p>El cosplay, contracción de <em>costume play</em> («interpretar disfrazado»), es mucho más que un pasatiempo: es una <strong>actividad representativa</strong> y una subcultura artística en constante expansión.</p>
+                <p>A diferencia de un disfraz convencional, su propósito principal es encarnar y representar dramáticamente a personajes específicos de cómics, cine, literatura, anime, manga y videojuegos. Los participantes, llamados <em>cosplayers</em>, diseñan, confeccionan y dan vida a estas ficciones, construyendo una comunidad unida por la creatividad y la expresión de la identidad.</p>
+            </div>
+<div class="intro-badge">
+                <h3>Proyecto Integrador 2026</h3>
+                <p><strong>Tribus Urbanas del AMBA:</strong> Una experiencia de investigación y registro multimedia interactiva que realicé como propuesta escolar para el secundario. Entre las distintas opciones, elegí volcarme hacia la subcultura del Cosplay para desarrollar este trabajo tan personal, en el cual deposité mi propia pasión y conocimientos sobre el tema.</p>
+<!--                
+                <h4 style="margin: 12px 0 6px 0; font-size: 1rem; color: var(--text-color);">Objetivos del Trabajo:</h4>
+                <ul style="padding-left: 20px; font-size: 0.95rem; margin-bottom: 12px;">
+                    <li>Investigar a fondo el origen, la evolución y la fuerte presencia cultural del Cosplay en la región.</li>
+                    <li>Aplicar técnicas avanzadas de diseño web responsive para la maquetación.</li>
+                    <li>Integrar producciones originales de fotografía, video y registros de sonido.</li>
+                </ul>
+
+                <p style="font-size: 0.9rem; border-top: 1px dashed var(--border-color); padding-top: 8px; margin-top: 8px;">
+                    ✨ <strong>Desafío Adicional Cumplido:</strong> Incluir un registro completo de entrevistas, recopilación de información valiosa y material propio obtenido de primera mano durante mi trabajo de campo.
+                </p>
+            </div>
+            -->
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 - Proyecto Integrador: Tribus Urbanas del AMBA</p>
+    </footer>
+
+    <script>
+    function crearPetalo() {
+        const petalo = document.createElement('div');
+        petalo.classList.add('petalo');
+        
+        petalo.style.left = Math.random() * window.innerWidth + 'px';
+        const tamaño = Math.random() * 8 + 6; 
+        petalo.style.width = tamaño + 'px';
+        petalo.style.height = (tamaño * 1.5) + 'px';
+        
+        const tonosRosa = ['#F5AFAF', '#F9DFDF', '#FFC0CB', '#FAE1E1'];
+        petalo.style.backgroundColor = tonosRosa[Math.floor(Math.random() * tonosRosa.length)];
+        
+        petalo.style.animationDuration = Math.random() * 3 + 4 + 's'; 
+        petalo.style.opacity = Math.random() * 0.6 + 0.4;
+
+        document.body.appendChild(petalo);
+
+        setTimeout(() => {
+            petalo.remove();
+        }, 7000);
+    }
+    setInterval(crearPetalo, 350);
+    </script>
+
+</body>
+</html>

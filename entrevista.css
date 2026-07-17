@@ -1,0 +1,257 @@
+:root {
+    --white: #FCF8F8;
+    --bg-card: #FBEFEF;
+    --border-color: #F9DFDF;
+    --accent-color: #F5AFAF;
+    --text-color: #4A3E3E;
+    --paper-bg: #FFFDFD;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--white);
+    color: var(--text-color);
+    overflow-x: hidden;
+}
+
+.entrevista-container {
+    max-width: 1200px; 
+    width: 90%;
+    margin: 40px auto;
+    background-color: var(--paper-bg);
+    border-radius: 20px;
+    padding: 45px;
+    box-shadow: 0 10px 30px rgba(74, 62, 62, 0.08);
+    border: 8px double var(--accent-color);
+}
+
+.entrevista-header {
+    text-align: center;
+    border-bottom: 2px dashed var(--accent-color);
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.entrevista-header h2 {
+    font-size: 2.1rem;
+    color: var(--text-color);
+    font-weight: 600;
+}
+
+.entrevista-meta {
+    font-style: italic;
+    color: #7A6A6A;
+    font-size: 0.95rem;
+    margin-top: 5px;
+}
+
+.entrevista-cuerpo {
+    text-align: justify;
+    line-height: 1.7;
+    font-size: 1.05rem;
+}
+
+.entrevista-cuerpo::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.entrevista-cuerpo p {
+    margin-bottom: 20px;
+}
+
+/* --- EPÍGRAFES EN FOTOS --- */
+.contenedor-epigrafe {
+    width: 280px;
+    margin-bottom: 25px;
+}
+
+.img-entrevista {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    border: 3px solid var(--border-color);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    display: block;
+}
+
+.epigrafe-texto {
+    font-size: 0.85rem;
+    color: #7A6A6A;
+    font-style: italic;
+    text-align: center;
+    margin-top: 8px;
+    line-height: 1.4;
+}
+
+.img-izq {
+    float: left;
+    margin-right: 25px;
+}
+
+.img-der {
+    float: right;
+    margin-left: 25px;
+}
+
+/* --- SECTOR MULTIMEDIA VIDEO --- */
+.video-section-wrapper {
+    max-width: 1200px;
+    width: 90%;
+    margin: 80px auto 100px auto; 
+    clear: both;
+}
+
+.video-section-title {
+    text-align: center;
+    font-size: 2.1rem;
+    font-weight: 600;
+    color: var(--text-color);
+    margin-bottom: 40px; 
+}
+
+.video-split-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.video-text-side {
+    flex: 1;
+}
+
+.video-text-side p {
+    color: #615353;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    text-align: justify; 
+}
+
+.video-text-side p:last-child {
+    margin-bottom: 0;
+}
+
+.video-vertical-side {
+    width: 320px;
+    flex-shrink: 0;
+}
+
+.video-container-vertical {
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    border: 4px solid var(--border-color);
+    background-color: #000;
+    aspect-ratio: 9 / 16;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.video-container-vertical video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; 
+}
+
+/* --- EFECTO SAKURA --- */
+.petalo {
+    position: fixed;
+    top: -20px;
+    pointer-events: none;
+    z-index: 9999;
+    border-radius: 0 70% 40% 70%;
+    transform-origin: left top;
+    animation: caer linear infinite;
+}
+
+@keyframes caer {
+    0% { top: -20px; transform: translateX(0) rotate(0deg); }
+    100% { top: 100vh; transform: translateX(150px) rotate(360deg); }
+}
+
+.footer {
+    margin-top: 0 !important; 
+    background-color: var(--white);
+    color: var(--text-color);
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    font-size: 0.9rem;
+    border-top: 1px solid var(--border-color); 
+    position: relative;
+    z-index: 10;
+}
+
+/* --- FIRMA DE AUTORA --- */
+.firma-autora {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    font-style: italic;
+    text-align: right; 
+    margin-top: 25px;
+    padding-right: 10px;
+    display: block;
+    
+    background: linear-gradient(270deg, var(--accent-color), #cf66a5, #5C66AD, var(--accent-color));
+    background-size: 600% 600%;
+    -webkit-background-clip: text;
+    background-clip: text; 
+    -webkit-text-fill-color: transparent;
+    
+    animation: brilloFirma 12s ease infinite;
+}
+
+@keyframes brilloFirma {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* --- RESPONSIVE CELULARES --- */
+@media (max-width: 768px) {
+    .entrevista-container {
+        padding: 25px;
+    }
+
+    .entrevista-header h2 {
+        font-size: 1.5rem;
+    }
+
+    .contenedor-epigrafe {
+        float: none !important;
+        display: block;
+        width: 100%;
+        max-width: 350px;
+        margin: 20px auto !important;
+    }
+
+    .video-section-title {
+        font-size: 1.6rem;
+        margin-bottom: 25px;
+    }
+
+    .video-split-container {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .video-text-side p {
+        text-align: left; 
+    }
+
+    .video-vertical-side {
+        width: 100%;
+        max-width: 280px; 
+    }
+}
